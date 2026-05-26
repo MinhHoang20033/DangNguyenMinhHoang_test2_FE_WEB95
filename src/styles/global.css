@@ -1,0 +1,107 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f6fa;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+    sans-serif;
+}
+
+.app-layout {
+  min-height: 100vh;
+}
+
+.app-sider {
+  border-right: 1px solid #f0f0f0;
+}
+
+.app-sider-title {
+  padding: 20px 16px;
+  font-weight: 700;
+  color: #1677ff;
+}
+
+.app-header {
+  background: #fff;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #f0f0f0;
+  height: 64px;
+}
+
+.app-logo {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1677ff;
+}
+
+.app-content {
+  padding: 24px;
+}
+
+.page-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px 24px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.page-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.teachers-table .ant-table-thead > tr > th,
+.positions-table .ant-table-thead > tr > th {
+  background: #eef0ff !important;
+  font-weight: 600;
+}
+
+.teacher-cell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.teacher-list-avatar.ant-avatar {
+  flex-shrink: 0;
+  background: #f0f5ff;
+  border: 1px solid #e8e8e8;
+}
+
+.teacher-list-avatar.ant-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.teacher-meta .name {
+  font-weight: 600;
+  color: #1f1f1f;
+}
+
+.teacher-meta .email {
+  font-style: italic;
+  color: #8c8c8c;
+  font-size: 12px;
+}
+
+.teacher-meta .phone {
+  color: #595959;
+  font-size: 12px;
+}
+
+.degree-cell div {
+  line-height: 1.5;
+}
+
+.drawer-footer {
+  display: flex;
+  justify-content: flex-end;
+}

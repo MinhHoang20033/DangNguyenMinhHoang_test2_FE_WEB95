@@ -1,0 +1,322 @@
+
+
+.teacher-drawer .ant-drawer-header {
+  padding: 14px 20px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.teacher-drawer .ant-drawer-header-title {
+  flex: 1;
+  flex-direction: row-reverse;
+  justify-content: flex-start;
+}
+
+.teacher-drawer .ant-drawer-close {
+  order: -1;
+  margin-inline-end: 12px;
+  margin-inline-start: 0;
+  color: #595959;
+}
+
+.teacher-drawer .ant-drawer-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.teacher-drawer .ant-drawer-body {
+  padding: 16px 20px 20px;
+}
+
+.teacher-drawer .ant-drawer-footer {
+  padding: 10px 20px 14px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.teacher-drawer .ant-drawer-mask {
+  background: rgba(0, 0, 0, 0.45) !important;
+}
+
+.teacher-drawer-save {
+  min-width: 88px;
+  height: 34px;
+  border-radius: 6px;
+  color: #262626;
+  background: #fff;
+  border: 1px solid #d9d9d9;
+  box-shadow: none;
+}
+
+.teacher-drawer-save:hover {
+  color: #1677ff !important;
+  border-color: #1677ff !important;
+}
+
+
+.teacher-drawer-form .ant-form-item-label > label {
+  font-size: 13px;
+  color: #434343;
+  font-weight: 400;
+}
+
+.teacher-drawer-form .ant-form-item-label > label.ant-form-item-required::before {
+  color: #ff4d4f !important;
+}
+
+.teacher-drawer-form .ant-input,
+.teacher-drawer-form .ant-picker,
+.teacher-drawer-form .ant-select-selector {
+  border-radius: 6px !important;
+  min-height: 36px;
+}
+
+.teacher-drawer-divider {
+  margin: 12px 0 !important;
+  color: #8c8c8c !important;
+  font-size: 13px !important;
+  font-weight: 400 !important;
+}
+
+.teacher-drawer-divider.ant-divider-horizontal.ant-divider-with-text::before,
+.teacher-drawer-divider.ant-divider-horizontal.ant-divider-with-text::after {
+  border-block-start-color: #e8e8e8;
+}
+
+
+.teacher-drawer-top {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  margin-bottom: 4px;
+}
+
+.teacher-drawer-profile {
+  position: relative;
+  flex-shrink: 0;
+  width: 168px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding-top: 36px;
+}
+
+.teacher-drawer-avatar.ant-avatar {
+  flex-shrink: 0;
+  background: #f0f5ff;
+  border: 2px solid #f0f0f0;
+}
+
+.teacher-drawer-avatar.ant-avatar img {
+  object-fit: cover;
+}
+
+
+.teacher-drawer-file-input {
+  position: absolute !important;
+  width: 0 !important;
+  height: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  opacity: 0 !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  pointer-events: none !important;
+  visibility: hidden !important;
+  display: none !important;
+}
+
+.teacher-drawer-upload {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 100px;
+  border: 1px dashed #d9d9d9;
+  border-radius: 8px;
+  background: #fafafa;
+  cursor: pointer;
+  padding: 12px 8px;
+  text-align: center;
+  transition: border-color 0.2s;
+  font: inherit;
+  outline: none;
+}
+
+.teacher-drawer-upload:hover {
+  border-color: #1677ff;
+}
+
+.teacher-drawer-upload:focus-visible {
+  border-color: #1677ff;
+  box-shadow: 0 0 0 2px rgba(22, 119, 255, 0.15);
+}
+
+.teacher-drawer-upload-icon {
+  font-size: 22px;
+  color: #8c8c8c;
+  margin-bottom: 4px;
+}
+
+.teacher-drawer-upload-text {
+  font-size: 12px;
+  color: #8c8c8c;
+  line-height: 1.4;
+}
+
+.teacher-drawer-upload-link {
+  font-size: 13px;
+  color: #1677ff;
+  line-height: 1.4;
+}
+
+.teacher-drawer-personal {
+  flex: 1;
+  min-width: 0;
+}
+
+.teacher-drawer-personal .teacher-drawer-divider {
+  margin-top: 0 !important;
+}
+
+.teacher-drawer-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 16px;
+}
+
+.teacher-drawer-position {
+  margin-bottom: 8px;
+}
+
+.teacher-drawer-position .ant-select-selection-item {
+  border-radius: 4px;
+}
+
+
+.teacher-drawer-degree {
+  margin-top: 8px;
+}
+
+.teacher-drawer-degree-head {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.teacher-drawer-degree-head .teacher-drawer-divider--degree {
+  flex: 1;
+  margin: 8px 0 !important;
+}
+
+.teacher-drawer-degree-head .ant-btn {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+  background: #fff;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  font-size: 13px;
+  height: 28px;
+  padding: 0 12px;
+  box-shadow: none;
+}
+
+.teacher-degree-table {
+  border: 1px solid #f0f0f0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.teacher-degree-thead {
+  display: grid;
+  grid-template-columns: 120px 1fr 1fr 120px 100px 40px;
+  gap: 8px;
+  align-items: center;
+  padding: 10px 12px;
+  background: #eef0ff;
+  font-size: 13px;
+  font-weight: 600;
+  color: #434343;
+  border-bottom: 1px solid #e0e4f5;
+}
+
+.teacher-degree-trow {
+  display: grid;
+  grid-template-columns: 120px 1fr 1fr 120px 100px 40px;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 12px;
+  border-bottom: 1px solid #f0f0f0;
+  background: #fff;
+}
+
+.teacher-degree-trow:last-child {
+  border-bottom: none;
+}
+
+.teacher-degree-empty {
+  padding: 28px 16px;
+  text-align: center;
+  background: #fff;
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.teacher-degree-empty .ant-empty-description {
+  color: #8c8c8c;
+}
+
+.teacher-degree-delete {
+  color: #8c8c8c !important;
+}
+
+.teacher-degree-delete:hover {
+  color: #ff4d4f !important;
+}
+
+.teacher-degree-trow .ant-select,
+.teacher-degree-trow .ant-input {
+  width: 100%;
+}
+
+.teacher-degree-trow .ant-checkbox-wrapper {
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  .teacher-drawer-top {
+    flex-direction: column;
+  }
+
+  .teacher-drawer-profile {
+    width: 100%;
+    flex-direction: row;
+    padding-top: 0;
+    justify-content: flex-start;
+  }
+
+  .teacher-drawer-upload {
+    flex: 1;
+    min-height: 80px;
+  }
+
+  .teacher-drawer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .teacher-degree-thead,
+  .teacher-degree-trow {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+  }
+}
